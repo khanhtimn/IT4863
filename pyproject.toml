@@ -1,0 +1,48 @@
+[project]
+name = "scrape-law"
+version = "2.0.0"
+description = "Hệ thống cào và tìm kiếm văn bản pháp luật Việt Nam với Elasticsearch"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "khanhtimn", email = "your.email@example.com"}
+]
+license = {text = "MIT"}
+keywords = ["legal", "vietnam", "crawler", "elasticsearch", "ocr", "tesseract"]
+
+dependencies = [
+    "beautifulsoup4>=4.12.0",
+    "elasticsearch>=8.0.0",
+    "lxml>=4.9.0",
+    "pdf2image>=1.16.3",
+    "pillow>=10.0.0",
+    "pytesseract>=0.3.10",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+scrape-law = "main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]

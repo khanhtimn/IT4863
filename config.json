@@ -1,0 +1,32 @@
+{
+  "elasticsearch": {
+    "url": "${ELASTIC_URL}",
+    "username": "${ELASTIC_USERNAME}",
+    "password": "${ELASTIC_PASSWORD}",
+    "index_name": "${ELASTIC_INDEX}",
+    "batch_size": 50,
+    "timeout": 60
+  },
+  "scraping": {
+    "base_url": "https://vanban.chinhphu.vn",
+    "search_url": "https://vanban.chinhphu.vn/he-thong-van-ban",
+    "delay": 1.0,
+    "max_retries": 3,
+    "timeout": 30
+  },
+  "ocr": {
+    "dpi": 300,
+    "lang": "vie",
+    "cache_enabled": true,
+    "tesseract_cmd": "${TESSERACT_CMD}",
+    "poppler_path": "${POPPLER_PATH}",
+    "max_workers": 4
+  },
+  "directories": {
+    "scraped": "data/02_scraped",
+    "pdfs": "data/03_pdfs",
+    "ocr_cache": "data/04_ocr_cache",
+    "processed": "data/05_processed",
+    "logs": "logs"
+  }
+}

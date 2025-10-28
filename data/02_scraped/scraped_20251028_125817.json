@@ -1,0 +1,1288 @@
+{
+  "metadata": {
+    "crawled_at": "2025-10-28T12:58:19.244942",
+    "total_documents": 126,
+    "pages_crawled": 2,
+    "source": "https://vanban.chinhphu.vn/he-thong-van-ban"
+  },
+  "documents": [
+    {
+      "title": "Trang chủ",
+      "url": "https://chinhphu.vn",
+      "doc_id": null,
+      "number": "Chuyển đổi số",
+      "type": "Luật",
+      "issuer": "Ban cán sự Đảng Chính phủ",
+      "issue_date": "27/06/2025",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/99qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "Trang chủ",
+      "url": "https://chinhphu.vn",
+      "doc_id": null,
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "99/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214557&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "number": "Chuyển đổi số",
+      "type": "Luật",
+      "issuer": "Ban cán sự Đảng Chính phủ",
+      "issue_date": "27/06/2025",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/99qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "99/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214557&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Sửa đổi, bổ sung một số điều của Bộ Luật Tố tụng hình sự",
+      "type": "Sửa đổi, bổ sung một số điều của Bộ Luật Tố tụng hình sự",
+      "issuer": "Sửa đổi, bổ sung một số điều của Bộ Luật Tố tụng hình sự",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/99qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "98/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214587&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Luật sửa đổi bổ sung một số điều của 11 luật về quân sự, quốc phòng",
+      "type": "Luật sửa đổi bổ sung một số điều của 11 luật về quân sự, quốc phòng",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/98qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "97/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214586&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Mặt trận Tổ quốc Việt Nam, Luật Công đoàn, Luật Thanh niên và Luật Thực hiện dân chủ ở cơ sở",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Mặt trận Tổ quốc Việt Nam, Luật Công đoàn, Luật Thanh niên và Luật Thực hiện dân chủ ở cơ sở",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/97qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "96/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214588&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Các tổ chức tín dụng",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Các tổ chức tín dụng",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/96-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "95/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214604&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "type": "Luật Đường sắt",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/95qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "94/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214602&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "type": "Luật Năng lượng nguyên tử",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/94qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "93/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214603&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "type": "Luật Khoa học, công nghệ và đổi mới sáng tạo",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/93qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "08/2025/UBTVQH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214599&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa ăn nhân dân và Pháp lệnh Chi phí tố tụng",
+      "type": "Sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa ăn nhân dân và Pháp lệnh Chi phí tố tụng",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/08ubtvqh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "92/2025/QH1526/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214589&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "26/06/2025",
+      "type": "Luật Tham gia lực lượng gìn giữ hòa bình của Liên hợp quốc",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/92-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "91/2025/QH1526/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214590&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "26/06/2025",
+      "type": "Luật Bảo vệ dữ liệu cá nhân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "90/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/90qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "89/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214601&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "type": "Luật Ngân sách nhà nước",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/89qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "88/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214591&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/88qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "87/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214592&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/87qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "86/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214583&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Bộ Luật hình sự",
+      "type": "Luật sửa đổi, bổ sung một số điều của Bộ Luật hình sự",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Bộ Luật hình sự",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/86qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "85/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214582&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án",
+      "type": "Luật sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/85qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "84/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214594&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "type": "Luật Thanh tra",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/84qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "83/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214579&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/83qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "82/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214608&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Viện kiểm sát nhân dân",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Viện kiểm sát nhân dân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/82-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "81/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214577&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/81qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "80/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214576&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "type": "Luật Cán bộ, công chức",
+      "issuer": "Luật Cán bộ, công chức",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/80-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "79/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214593&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Quốc tịch Việt Nam",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Quốc tịch Việt Nam",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/79qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "78/2025/QH1518/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214606&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "18/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/78qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "77/2025/QH1518/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214600&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "18/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/77qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "76/2025/QH1517/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214562&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "17/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/76qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "75/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214561&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Quảng cáo",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Quảng cáo",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/75qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "74/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214560&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "type": "Luật Việc làm",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/74qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "73/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214559&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "type": "Luật Nhà giáo",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/73-qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "72/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214553&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "type": "Luật Tổ chức chính quyền địa phương",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/2025_807-808_72-2025-qh15..pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "71/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214609&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "number": "Luật Công nghiệp công nghệ số",
+      "type": "Luật Công nghiệp công nghệ số",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/71qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "70/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214672&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/luat70_2025.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "69/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214610&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Hóa chất",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "68/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214597&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Quản lý và đầu tư vốn nhà nước tại doanh nghiệp",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/68qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "67/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214607&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Thuế thu nhập doanh nghiệp",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/67qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "66/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214598&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Thuế tiêu thụ đặc biệt",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/66qhm.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "65/2025/QH1519/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213074&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "19/02/2025",
+      "type": "Luật Tổ chức chính quyền địa phương",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/luat65.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "64/2025/QH1519/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213327&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "19/02/2025",
+      "type": "Luật Ban hành văn bản quy phạm pháp luật",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/64_2025_qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "63/2025/QH1518/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212985&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "18/02/2025",
+      "type": "Luật Tổ chức Chính phủ",
+      "issuer": "Luật Tổ chức Chính phủ",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/luat63.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "62/2025/QH1517/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213073&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "17/02/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/luat-so-62.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "61/2024/QH1530/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212489&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "30/11/2024",
+      "type": "Luật Điện lực",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat61.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "60/2024/QH1530/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212488&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "30/11/2024",
+      "type": "Luật Dữ liệu",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat60.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "59/2024/QH1530/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212487&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "30/11/2024",
+      "type": "Luật Tư pháp người chưa thành niên",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat59.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "58/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212486&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "type": "Luật Đầu tư công",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat58.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "57/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212485&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat57.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "56/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212484&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán, Luật Kế toán, Luật Kiểm toán độc lập, Luật Ngân sách nhà nước, Luật Quản lý, sử dụng tài sản công, Luật Quản lý thuế, Luật Thuế thu nhập cá nhân, Luật Dự trữ quốc gia, Luật Xử lý vi phạm hành chính",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán, Luật Kế toán, Luật Kiểm toán độc lập, Luật Ngân sách nhà nước, Luật Quản lý, sử dụng tài sản công, Luật Quản lý thuế, Luật Thuế thu nhập cá nhân, Luật Dự trữ quốc gia, Luật Xử lý vi phạm hành chính",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat56.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "55/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212483&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "type": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat55.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "54/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212482&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "type": "Luật Địa chất và khoáng sản",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat54.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "53/2024/QH1528/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212481&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "28/11/2024",
+      "type": "Luật Phòng, chống mua bán người",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat53.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "52/2024/QH1528/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212480&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "28/11/2024",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Sĩ quan quân đội nhân dân Việt Nam",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Sĩ quan quân đội nhân dân Việt Nam",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat52.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "51/2024/QH1527/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212479&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/11/2024",
+      "number": "Luật Sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế",
+      "type": "Luật Sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat51.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "2",
+      "url": "https://vanban.chinhphu.vn/javascript:__doPostBack('ctrl_191017_163$grvDocument','Page$2')",
+      "doc_id": null,
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "2",
+      "url": "https://vanban.chinhphu.vn/javascript:__doPostBack('ctrl_191017_163$grvDocument','Page$2')",
+      "doc_id": null,
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản mới",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=0&mode=1&maxresults=50",
+      "doc_id": "0",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản quy phạm pháp luật",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1",
+      "doc_id": "1",
+      "type": "Văn bản quy phạm pháp luật",
+      "issuer": "Quốc hội",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản hợp nhất",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=2629&mode=1",
+      "doc_id": "2629",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản chỉ đạo điều hành",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=2&mode=1",
+      "doc_id": "2",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Nghị quyết của Chính phủ",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
+      "doc_id": "509",
+      "issuer": "Nghị quyết của Chính phủ",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Nghị quyết phiên họp của Chính phủ",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=189&mode=1",
+      "doc_id": "189",
+      "issuer": "Nghị quyết phiên họp của Chính phủ",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Báo cáo của Chính phủ",
+      "url": "https://vanban.chinhphu.vn/bao-cao-cua-chinh-phu?classid=2643&mode=1",
+      "doc_id": "2643",
+      "issuer": "Báo cáo của Chính phủ",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Thủ tướng và thành viên Chính phủ trả lời chất vấn của ĐBQH",
+      "url": "https://vanban.chinhphu.vn/thu-tuong-va-thanh-vien-chinh-phu-tra-loi-chat-van-cua-dbqh?classid=2644&mode=1",
+      "doc_id": "2644",
+      "issuer": "Thủ tướng và thành viên Chính phủ trả lời chất vấn của ĐBQH",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Trang chủ",
+      "url": "https://chinhphu.vn",
+      "doc_id": null,
+      "number": "Chuyển đổi số",
+      "type": "Luật",
+      "issuer": "Ban cán sự Đảng Chính phủ",
+      "issue_date": "27/06/2025",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/99qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "Trang chủ",
+      "url": "https://chinhphu.vn",
+      "doc_id": null,
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "99/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214557&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "number": "Chuyển đổi số",
+      "type": "Luật",
+      "issuer": "Ban cán sự Đảng Chính phủ",
+      "issue_date": "27/06/2025",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/99qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "99/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214557&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Sửa đổi, bổ sung một số điều của Bộ Luật Tố tụng hình sự",
+      "type": "Sửa đổi, bổ sung một số điều của Bộ Luật Tố tụng hình sự",
+      "issuer": "Sửa đổi, bổ sung một số điều của Bộ Luật Tố tụng hình sự",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/99qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "98/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214587&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Luật sửa đổi bổ sung một số điều của 11 luật về quân sự, quốc phòng",
+      "type": "Luật sửa đổi bổ sung một số điều của 11 luật về quân sự, quốc phòng",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/98qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "97/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214586&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Mặt trận Tổ quốc Việt Nam, Luật Công đoàn, Luật Thanh niên và Luật Thực hiện dân chủ ở cơ sở",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Mặt trận Tổ quốc Việt Nam, Luật Công đoàn, Luật Thanh niên và Luật Thực hiện dân chủ ở cơ sở",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/97qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "96/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214588&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Các tổ chức tín dụng",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Các tổ chức tín dụng",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/96-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "95/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214604&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "type": "Luật Đường sắt",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/95qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "94/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214602&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "type": "Luật Năng lượng nguyên tử",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/94qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "93/2025/QH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214603&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "type": "Luật Khoa học, công nghệ và đổi mới sáng tạo",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/93qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "08/2025/UBTVQH1527/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214599&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/06/2025",
+      "number": "Sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa ăn nhân dân và Pháp lệnh Chi phí tố tụng",
+      "type": "Sửa đổi, bổ sung một số điều của Pháp lệnh Thủ tục bắt giữ tàu biển, Pháp lệnh Thủ tục bắt giữ tàu bay, Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiên bắt buộc, Pháp lệnh Xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng, Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa ăn nhân dân và Pháp lệnh Chi phí tố tụng",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/08ubtvqh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "92/2025/QH1526/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214589&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "26/06/2025",
+      "type": "Luật Tham gia lực lượng gìn giữ hòa bình của Liên hợp quốc",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/92-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "91/2025/QH1526/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214590&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "26/06/2025",
+      "type": "Luật Bảo vệ dữ liệu cá nhân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "90/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/90qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "89/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214601&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "type": "Luật Ngân sách nhà nước",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/89qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "88/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214591&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/88qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "87/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214592&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/87qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "86/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214583&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Bộ Luật hình sự",
+      "type": "Luật sửa đổi, bổ sung một số điều của Bộ Luật hình sự",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Bộ Luật hình sự",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/86qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "85/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214582&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án",
+      "type": "Luật sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/85qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "84/2025/QH1525/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214594&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "25/06/2025",
+      "type": "Luật Thanh tra",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/84qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "83/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214579&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/83qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "82/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214608&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Viện kiểm sát nhân dân",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Viện kiểm sát nhân dân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/82-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "81/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214577&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/81qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "80/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214576&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "type": "Luật Cán bộ, công chức",
+      "issuer": "Luật Cán bộ, công chức",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/80-qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "79/2025/QH1524/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214593&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "24/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Quốc tịch Việt Nam",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Quốc tịch Việt Nam",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/79qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "78/2025/QH1518/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214606&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "18/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/78qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "77/2025/QH1518/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214600&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "18/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/77qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "76/2025/QH1517/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214562&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "17/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/76qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "75/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214561&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Quảng cáo",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Quảng cáo",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/75qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "74/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214560&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "type": "Luật Việc làm",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/74qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "73/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214559&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "type": "Luật Nhà giáo",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/73-qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "72/2025/QH1516/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214553&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "16/06/2025",
+      "type": "Luật Tổ chức chính quyền địa phương",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/2025_807-808_72-2025-qh15..pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "71/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214609&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "number": "Luật Công nghiệp công nghệ số",
+      "type": "Luật Công nghiệp công nghệ số",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/71qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "70/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214672&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/luat70_2025.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "69/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214610&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Hóa chất",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "68/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214597&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Quản lý và đầu tư vốn nhà nước tại doanh nghiệp",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/68qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "67/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214607&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Thuế thu nhập doanh nghiệp",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/67qh.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "66/2025/QH1514/06/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214598&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "14/06/2025",
+      "type": "Luật Thuế tiêu thụ đặc biệt",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/66qhm.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "65/2025/QH1519/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213074&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "19/02/2025",
+      "type": "Luật Tổ chức chính quyền địa phương",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/luat65.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "64/2025/QH1519/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213327&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "19/02/2025",
+      "type": "Luật Ban hành văn bản quy phạm pháp luật",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/64_2025_qh15.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "63/2025/QH1518/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212985&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "18/02/2025",
+      "type": "Luật Tổ chức Chính phủ",
+      "issuer": "Luật Tổ chức Chính phủ",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/luat63.signed.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "62/2025/QH1517/02/2025",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213073&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "17/02/2025",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội",
+      "issuer": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/luat-so-62.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "61/2024/QH1530/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212489&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "30/11/2024",
+      "type": "Luật Điện lực",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat61.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "60/2024/QH1530/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212488&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "30/11/2024",
+      "type": "Luật Dữ liệu",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat60.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "59/2024/QH1530/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212487&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "30/11/2024",
+      "type": "Luật Tư pháp người chưa thành niên",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat59.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "58/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212486&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "type": "Luật Đầu tư công",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat58.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "57/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212485&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat57.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "56/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212484&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán, Luật Kế toán, Luật Kiểm toán độc lập, Luật Ngân sách nhà nước, Luật Quản lý, sử dụng tài sản công, Luật Quản lý thuế, Luật Thuế thu nhập cá nhân, Luật Dự trữ quốc gia, Luật Xử lý vi phạm hành chính",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Chứng khoán, Luật Kế toán, Luật Kiểm toán độc lập, Luật Ngân sách nhà nước, Luật Quản lý, sử dụng tài sản công, Luật Quản lý thuế, Luật Thuế thu nhập cá nhân, Luật Dự trữ quốc gia, Luật Xử lý vi phạm hành chính",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat56.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "55/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212483&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "type": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat55.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "54/2024/QH1529/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212482&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "29/11/2024",
+      "type": "Luật Địa chất và khoáng sản",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat54.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "53/2024/QH1528/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212481&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "28/11/2024",
+      "type": "Luật Phòng, chống mua bán người",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat53.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "52/2024/QH1528/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212480&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "28/11/2024",
+      "number": "Luật sửa đổi, bổ sung một số điều của Luật Sĩ quan quân đội nhân dân Việt Nam",
+      "type": "Luật sửa đổi, bổ sung một số điều của Luật Sĩ quan quân đội nhân dân Việt Nam",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat52.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "51/2024/QH1527/11/2024",
+      "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212479&classid=1&typegroupid=3",
+      "doc_id": "27160",
+      "issue_date": "27/11/2024",
+      "number": "Luật Sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế",
+      "type": "Luật Sửa đổi, bổ sung một số điều của Luật Bảo hiểm y tế",
+      "has_attachment": true,
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat51.pdf",
+      "crawled_at": null
+    },
+    {
+      "title": "2",
+      "url": "https://vanban.chinhphu.vn/javascript:__doPostBack('ctrl_191017_163$grvDocument','Page$2')",
+      "doc_id": null,
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "2",
+      "url": "https://vanban.chinhphu.vn/javascript:__doPostBack('ctrl_191017_163$grvDocument','Page$2')",
+      "doc_id": null,
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản mới",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=0&mode=1&maxresults=50",
+      "doc_id": "0",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản quy phạm pháp luật",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1",
+      "doc_id": "1",
+      "type": "Văn bản quy phạm pháp luật",
+      "issuer": "Quốc hội",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản hợp nhất",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=2629&mode=1",
+      "doc_id": "2629",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Văn bản chỉ đạo điều hành",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=2&mode=1",
+      "doc_id": "2",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Nghị quyết của Chính phủ",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
+      "doc_id": "509",
+      "issuer": "Nghị quyết của Chính phủ",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Nghị quyết phiên họp của Chính phủ",
+      "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=189&mode=1",
+      "doc_id": "189",
+      "issuer": "Nghị quyết phiên họp của Chính phủ",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Báo cáo của Chính phủ",
+      "url": "https://vanban.chinhphu.vn/bao-cao-cua-chinh-phu?classid=2643&mode=1",
+      "doc_id": "2643",
+      "issuer": "Báo cáo của Chính phủ",
+      "has_attachment": false,
+      "crawled_at": null
+    },
+    {
+      "title": "Thủ tướng và thành viên Chính phủ trả lời chất vấn của ĐBQH",
+      "url": "https://vanban.chinhphu.vn/thu-tuong-va-thanh-vien-chinh-phu-tra-loi-chat-van-cua-dbqh?classid=2644&mode=1",
+      "doc_id": "2644",
+      "issuer": "Thủ tướng và thành viên Chính phủ trả lời chất vấn của ĐBQH",
+      "has_attachment": false,
+      "crawled_at": null
+    }
+  ]
+}
